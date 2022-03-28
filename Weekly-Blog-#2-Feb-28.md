@@ -1,1 +1,1 @@
-.
+This week wasn't incredibly interesting project-wise. We
