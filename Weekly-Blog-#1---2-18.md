@@ -1,0 +1,1 @@
+Starting next Monday each person should be making an entry in a weekly blog about your progress, your project, or something interesting you learned related to open source during your class explorations.
