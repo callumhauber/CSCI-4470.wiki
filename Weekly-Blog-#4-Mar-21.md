@@ -1,1 +1,5 @@
-.
+Progress on our OSS project has been a bit slow, but we've had Spring break and things have generally been pretty busy. We decided to go with Jest for a testing framework and setup GitHub Projects to integrate with issues we create on the project, so we can have a kanban-style setup for assigning and tracking the progress on different issues. We have our interim report tommorrow, and I think I'm okay with our progress so far.
+
+What I really want to get done is a good "skeleton" infrastructure for our project so that it's much more easily extensible in the future, and so that myself, my fraternity brother, and other possible contributors have a good base to build off of, and can easily work in parallel on new modules and features.
+
+I'm also excited to start to learn more about GitHub CI, because it seems like such a great tool for making sure larger projects keep working properly, as well as code style is adhered too. I can tell they're great things to know for the job market. I'm also really excited to learn more about Docker. I make use of Docker on my home server, but most of what I do are ready-made images and editing configuration files. I want to learn how to use Docker to make and host my own personal portfolio website from my server.
