@@ -1,1 +1,7 @@
-This week wasn't incredibly interesting project-wise. We
+This week wasn't incredibly interesting project-wise. We used NextJS to setup our project, which is basically React with some nice quality of life features. Something interesting I did find in the last week is a note-taking app called [Notable](https://github.com/notable/notable), which is a pretty simple yet feature-full open source program. It's got a great comparison with many other note-taking programs on it's GitHub readme. I learned pretty quickly that unfortunately it's not for mobile, and the creator closed the source because it became a major source of income for him and he wanted to protect it while he figured out a better way to license it.
+
+After that I found another program called [Obsidian.md](https://obsidian.md/), which isn't open source, but is available on all platforms. I'm including it here because it's really good, has a lot of open themes, and stores all of it's notes as `.md` files, so it's open in terms of users being able to take their notes to other platforms easily, and makes sure that if the project ever dies out that no one is stuck. I think it's a pretty great way to still stay "open."
+
+One more note-taking program I found that is open source is [Trilium](https://github.com/zadam/trilium). Although it's not for mobile, it's still open source unlike Notable, and it seems to be very similar to Obsidian.md in a lot of ways. It even allowed importing notes through `.md` files, which is great.
+
+My main reason for looking for other note-taking programs is that I've grown really tired of Google Keep, because it's all web-based and has very minimal features, as well as being a nightmare to properly organize and search.
